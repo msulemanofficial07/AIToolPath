@@ -46,7 +46,7 @@
     @media(max-width:800px){.nav-dropdown>.mega-menu{display:none!important}.nav-actions{margin-left:auto;display:flex;justify-content:flex-end;flex:0 0 auto}.menu-toggle{margin-left:auto}}
     .mega-menu{left:50%;transform:translateX(-50%);width:min(870px,calc(100vw - 32px))}.mega-menu>section{padding:0;margin:0}.mega-menu>section+section{padding-left:22px;border-left:1px solid #e6ece7}.mega-menu-1{width:min(540px,calc(100vw - 32px))}.mega-menu-heading{margin-bottom:14px;font-size:12px}.nav-links .mega-menu-link{padding:7px 0;font-size:16px;line-height:1.5}.nav-links .mega-menu-trending{position:relative;padding-left:18px}.nav-links .mega-menu-trending:before{position:absolute;left:1px;content:"\203A";font-size:19px;line-height:1.2}.mega-menu-footer{grid-column:1/-1;display:flex;align-items:center;gap:9px;margin:4px -28px -25px;padding:16px 28px;border-top:1px solid #e6ece7;border-radius:0 0 8px 8px;background:#fbfcfa;color:var(--ink);font-size:11px;font-weight:700;letter-spacing:1px;text-decoration:none;text-transform:uppercase}.mega-menu-footer:after{margin-left:2px;content:"\2192";color:var(--green-dark);font-size:17px}
   </style>
-<link rel="stylesheet" href="typography.css"></head>
+<link rel="stylesheet" href="typography.css?v=4"></head>
 <body>
   <header class="topbar">
     <div class="wrap nav">
@@ -124,16 +124,28 @@
       <p>At Best AI Tool Path, our goal is to make that choice easier. Based on years of exploring and using AI tools, I want to help you discover useful platforms, understand their strengths and limitations, and choose solutions that genuinely fit your needs.</p>
       <p>Whether you're a student, content creator, digital marketer, freelancer, business owner or technology enthusiast, this guide is a starting point for finding the right AI tools in 2026.</p>
 
-      <h2 id="find-tool">Find the Best AI Tool for Your Needs</h2>
+      <h2 id="find-tool" class="guide-section-title">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5M10.5 7v7M7 10.5h7"></path></svg>
+        <span>Find the Best AI Tool for Your Needs</span>
+      </h2>
       <p>Looking for an AI tool to generate images, create videos, produce realistic voices or conduct research? You don't need to explore every platform to find what you're looking for.</p>
-      <p>Use the table below to jump directly to our dedicated guides.</p>
+      <p>Use the quick links to jump to a topic, then open its guide in the table below.</p>
+      <nav class="guide-jump" aria-label="Jump to an AI tool guide">
+        <span class="guide-jump-label">Jump to:</span>
+        <a href="#guide-images"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="m21 15-5-5L5 21"></path></svg>Images</a>
+        <a href="#guide-video"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="m10 8 6 4-6 4z"></path></svg>Video</a>
+        <a href="#guide-voice"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v18M8 7v10M4 10v4M16 7v10M20 10v4"></path></svg>Voice</a>
+        <a href="#guide-coding"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"></path></svg>Coding</a>
+        <a href="#guide-research"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>Research</a>
+        <a href="#guide-marketing"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 18-5v12L3 13zM11 14.5 13 21h4l-2.5-7.5M3 11v2"></path></svg>Marketing</a>
+      </nav>
       <table class="guide-table"><thead><tr><th>What do you want to do?</th><th>Explore our guide</th></tr></thead><tbody>
-        <tr><td>Find the best AI Image Tools</td><td><a href="top-ai-tools.html#canva">Best AI Assistants in 2026</a></td></tr>
-        <tr><td>Create videos with AI</td><td><a href="top-ai-tools.html#runway">Best AI Video Generators in 2026</a></td></tr>
-        <tr><td>Generate realistic voices</td><td><a href="top-ai-tools.html#elevenlabs">Best AI Voice Generators in 2026</a></td></tr>
-        <tr><td>Create music and audio</td><td><a href="top-ai-tools.html#elevenlabs">Best AI Music Generators in 2026</a></td></tr>
-        <tr><td>Write and develop code</td><td><a href="best-ai-coding-assistants.html">Best AI Coding Tools in 2026</a></td></tr>
-        <tr><td>Improve SEO and marketing</td><td><a href="ai-marketing-tools.html">Best AI SEO Tools in 2026</a></td></tr>
+        <tr id="guide-images"><td>Find AI tools for image design</td><td><a href="top-ai-tools.html#canva">Explore Canva's AI design tools</a></td></tr>
+        <tr id="guide-video"><td>Create videos with AI</td><td><a href="top-ai-tools.html#runway">Explore Runway's video tools</a></td></tr>
+        <tr id="guide-voice"><td>Generate realistic voices</td><td><a href="top-ai-tools.html#elevenlabs">Explore ElevenLabs voice tools</a></td></tr>
+        <tr id="guide-coding"><td>Write and develop code</td><td><a href="best-ai-coding-assistants.html">AI coding assistants guide</a></td></tr>
+        <tr id="guide-research"><td>Research and compare sources</td><td><a href="best-ai-for-research.html">AI tools for research</a></td></tr>
+        <tr id="guide-marketing"><td>Improve SEO and marketing</td><td><a href="ai-marketing-tools.html">AI marketing tools guide</a></td></tr>
       </tbody></table>
       <p>Each guide explores relevant tools, their main features, practical uses, pricing and limitations to help you make a more informed decision.</p>
 
