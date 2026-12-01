@@ -7,3 +7,5 @@ body.menu-open{overflow:hidden}.site-nav{position:relative}.site-nav .nav-links{
 article .roundup-tool{padding:4px 0 18px;border-bottom:1px solid var(--line)}
 article .roundup-tool + .roundup-tool{margin-top:22px}
 article .roundup-tool h3{scroll-margin-top:90px}
+@media(min-width:801px){.site-nav{flex-direction:row;align-items:center;justify-content:space-between;gap:18px;padding:0}.site-nav .nav-links{display:flex;align-items:center;flex-wrap:nowrap;gap:clamp(12px,1.7vw,20px);margin-left:auto}.site-menu-toggle{display:none!important}.site-nav:after{display:none}}
+@media(max-width:800px){.site-nav{min-height:64px;flex-direction:row;align-items:center;justify-content:space-between;gap:16px;padding:0}.site-nav .nav-links{display:none}.site-menu-toggle{display:inline-grid!important;margin-left:auto}}

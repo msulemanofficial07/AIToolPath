@@ -19,7 +19,7 @@ The review pages describe the author's stated experience as a freelancer and stu
 
 ## Brand and layout
 
-The CSS variables near the top of the `<style>` block control the palette, content width, and type families. The wordmark is drawn with CSS in `.brand-mark`; no third-party logo is used. The page has responsive mobile navigation and honors reduced-motion preferences.
+The CSS variables near the top of the `<style>` block control the palette, content width, and type families. The wordmark is drawn with CSS in `.brand-mark`; no third-party logo is used. Desktop headers show links to the site's guides, tools, resources, and about pages; smaller screens keep the three-line menu and drawer. The layout honors reduced-motion preferences.
 
 ## Search and SEO
 
