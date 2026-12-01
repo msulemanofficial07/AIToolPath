@@ -19,7 +19,7 @@
   <script src="compare.js" defer></script>
 </head>
 <body>
-  <header class="site-header"><div class="wrap site-nav"><a class="brand" href="index.html">Best AI Tool Path</a><nav class="nav-links" aria-label="Primary navigation"><a href="top-ai-tools.html">Blog</a><a href="index.html#find-tool">Products</a><a href="compare.html">Resources</a><a href="about.html">About</a><a href="editorial-policy.html">Editorial policy</a></nav></div></header>
+  <header class="site-header"><div class="wrap site-nav"><a class="brand" href="index.html">Best AI Tool Path</a><nav class="nav-links" aria-label="Primary navigation"><a href="top-ai-tools.html">Blog</a><a href="index.html#find-tool">AI Tools</a><a href="compare.html">Compare</a><a href="about.html">About</a><a href="editorial-policy.html">Editorial policy</a></nav></div></header>
   <main>
     <section class="page-hero wrap"><p class="breadcrumbs"><a href="index.html">Home</a> / Compare tools</p><p class="eyebrow">Task-first comparison</p><h1>Compare two AI tools for your work</h1><p class="lede">Choose a task and two tools. The comparison explains which workflow each tool may suit, the practical trade-offs, and what you should verify before paying or sharing sensitive information.</p><p class="page-meta">Editorial guidance, not a lab benchmark or a universal winner. Models and plans change; check provider sources.</p></section>
     <aside class="ad-slot wrap" aria-label="Advertisement placement"><b>Advertisement</b><span>Reserved ad placement · no ad network is connected</span></aside>
@@ -68,5 +68,5 @@
   function setMenu(open){toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu');menu.classList.toggle('open',open);overlay.classList.toggle('open',open);document.body.classList.toggle('menu-open',open);menu.setAttribute('aria-hidden',String(!open));if(open)document.querySelector('#siteDrawerClose').focus()}
   toggle.addEventListener('click',function(){setMenu(toggle.getAttribute('aria-expanded')!=='true')}); document.querySelector('#siteDrawerClose').addEventListener('click',function(){setMenu(false)}); overlay.addEventListener('click',function(){setMenu(false)}); menu.addEventListener('click',function(event){if(event.target.closest('a'))setMenu(false)}); document.addEventListener('keydown',function(event){if(event.key==='Escape')setMenu(false)});
 })();
-</script></body>
+</script><script src="site-navigation.js"></script></body>
 </html>
