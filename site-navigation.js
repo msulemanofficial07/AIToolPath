@@ -4,19 +4,23 @@
       label: "Blog",
       sections: [
         {
-          title: "Guides",
+          title: "Categories",
           links: [
-            ["Top 15 AI tools", "top-ai-tools.html"],
             ["AI tools for students", "best-ai-tools-for-students.html"],
             ["AI tools for freelancers", "best-ai-tools-for-freelancers.html"],
             ["AI for research", "best-ai-for-research.html"],
             ["AI coding assistants", "best-ai-coding-assistants.html"],
-            ["AI marketing tools", "ai-marketing-tools.html"]
+            ["AI marketing tools", "ai-marketing-tools.html"],
+            ["AI image tools", "top-ai-tools.html#canva"],
+            ["AI video tools", "top-ai-tools.html#runway"],
+            ["AI voice tools", "top-ai-tools.html#elevenlabs"]
           ]
         },
         {
-          title: "Tool reviews",
+          title: "Guides",
           links: [
+            ["Top 15 AI tools", "top-ai-tools.html"],
+            ["Top 5 AI tools", "index.html#top-recommendations"],
             ["ChatGPT review", "chatgpt-review.html"],
             ["Claude review", "claude-review.html"],
             ["Google Gemini review", "gemini-review.html"],
@@ -25,14 +29,17 @@
           ]
         },
         {
-          title: "Popular comparisons",
+          title: "Trending now",
+          linkClass: "mega-menu-link mega-menu-trending",
           links: [
             ["ChatGPT vs Claude", "chatgpt-vs-claude.html"],
             ["Perplexity vs Gemini", "perplexity-vs-gemini-research.html"],
-            ["Claude vs GitHub Copilot", "claude-vs-github-copilot-coding.html"]
+            ["Claude vs GitHub Copilot", "claude-vs-github-copilot-coding.html"],
+            ["Compare AI tools", "compare.html"]
           ]
         }
-      ]
+      ],
+      footer: ["See all posts", "top-ai-tools.html"]
     },
     {
       label: "AI Tools",
@@ -115,7 +122,7 @@
       heading.textContent = section.title;
       if (headingClass) heading.className = headingClass;
       column.appendChild(heading);
-      addLinks(column, section.links, linksClass);
+      addLinks(column, section.links, section.linkClass || linksClass);
       parent.appendChild(column);
     });
   }
@@ -134,6 +141,13 @@
       var panel = document.createElement("div");
       panel.className = "mega-menu mega-menu-" + group.sections.length;
       addSections(panel, group.sections, "mega-menu-heading", "mega-menu-link");
+      if (group.footer) {
+        var footerLink = document.createElement("a");
+        footerLink.href = group.footer[1];
+        footerLink.className = "mega-menu-footer";
+        footerLink.textContent = group.footer[0];
+        panel.appendChild(footerLink);
+      }
       dropdown.appendChild(panel);
       nav.appendChild(dropdown);
     });
