@@ -34,3 +34,31 @@ article .roundup-tool h3{scroll-margin-top:90px}
 .site-drawer-section,.drawer-section{display:block;padding:13px 4px 3px;color:#66736e;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
 @media(max-width:800px){.nav-dropdown>.mega-menu{display:none!important}.site-nav .site-menu-toggle{flex:0 0 46px;align-self:center}.site-nav .nav-actions{margin-left:auto;display:flex;justify-content:flex-end;flex:0 0 auto}}
 @media(max-width:560px){.compare-result .compare-table{display:block;width:100%;border:0;border-collapse:separate}.compare-result .compare-table thead{display:none}.compare-result .compare-table tbody{display:grid;gap:12px}.compare-result .compare-table tbody tr{display:block;overflow:hidden;border:1px solid var(--line);border-radius:5px;background:#fff}.compare-result .compare-table tbody th[scope="row"]{display:block;width:100%;padding:10px 12px;border:0;border-bottom:1px solid var(--line);background:#e9eee8}.compare-result .compare-table tbody td{display:block;width:100%;padding:10px 12px;border:0;border-bottom:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}.compare-result .compare-table tbody td:last-child{border-bottom:0}.compare-result .compare-table tbody td:before{display:block;margin-bottom:4px;color:#66736e;font-size:10px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;content:attr(data-label)}.compare-result .compare-table tbody td a{overflow-wrap:anywhere}}
+
+.compare-controls{grid-template-columns:repeat(3,minmax(0,1fr)) auto}
+.compare-controls .button{white-space:nowrap}
+.compare-result__heading{margin:8px 0 18px}
+.compare-result__heading .eyebrow{margin-bottom:4px}
+.compare-result__heading h2{margin:0;font:700 clamp(24px,3vw,34px)/1.2 var(--display);letter-spacing:-.7px;overflow-wrap:anywhere}
+.compare-result__heading h2 span{color:#7b8981;font-weight:500}
+.compare-verdict{padding:22px 24px;border:1px solid #cfe2f3;border-left:5px solid #329de1;border-radius:8px;background:linear-gradient(120deg,#f0f8ff,#f7fbff)}
+.compare-verdict__eyebrow{margin:0 0 4px;color:#237db5;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.compare-verdict h3{margin:0 0 8px;font:700 26px/1.2 var(--display)}
+.compare-verdict p{margin:8px 0}
+.compare-verdict--no-winner{border-color:#e4d8ba;border-left-color:#cf9d39;background:#fffaf0}
+.compare-verdict--no-winner .compare-verdict__eyebrow{color:#8b671d}
+.compare-verdict__note{padding-top:10px;border-top:1px solid #dce8f1;color:#58665f;font-size:14px}
+.compare-verdict a{font-weight:700}
+.compare-table-wrap{margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:7px;background:#fff}
+.compare-result .compare-table{margin:0;table-layout:fixed}
+.compare-result .compare-table th:first-child{width:19%}
+.compare-result .compare-table th:not(:first-child){width:40.5%}
+.compare-result .compare-table thead th{padding:14px;background:#e8f2f9;color:#203b4d;font-size:14px}
+.compare-result .compare-table tbody th[scope="row"]{font-size:14px}
+.compare-result .compare-table td{overflow-wrap:anywhere}
+.compare-result .compare-table td a{display:inline-block;margin:2px 12px 2px 0;font-weight:700}
+.compare-test{margin-top:20px;padding:20px 22px;border:1px solid #dce8dd;border-radius:8px;background:#f4f8f2}
+.compare-test h3{margin:0 0 8px;font:700 20px/1.3 var(--display)}
+.compare-test p{margin:8px 0;color:#43534a}
+@media(max-width:800px){.compare-controls{grid-template-columns:1fr 1fr}.compare-controls .compare-field:nth-child(3),.compare-controls .button{grid-column:1/-1}}
+@media(max-width:560px){.compare-controls{grid-template-columns:1fr}.compare-controls .compare-field:nth-child(3){grid-column:auto}.compare-controls .button{width:100%}.compare-result__heading h2{font-size:25px}.compare-verdict{padding:17px}.compare-verdict h3{font-size:23px}.compare-table-wrap{overflow:visible;border:0;background:transparent}.compare-result .compare-table{table-layout:auto}.compare-result .compare-table th:first-child,.compare-result .compare-table th:not(:first-child){width:auto}.compare-result .compare-table tbody td a{margin-right:8px}.compare-test{padding:16px}}
