@@ -34,7 +34,6 @@
           links: [
             ["ChatGPT vs Claude", "chatgpt-vs-claude.html"],
             ["Perplexity vs Gemini", "perplexity-vs-gemini-research.html"],
-            ["Claude vs GitHub Copilot", "claude-vs-github-copilot-coding.html"],
             ["Compare AI tools", "compare.html"]
           ]
         }
@@ -83,8 +82,7 @@
           links: [
             ["Open the comparison tool", "compare.html"],
             ["ChatGPT vs Claude", "chatgpt-vs-claude.html"],
-            ["Perplexity vs Gemini for research", "perplexity-vs-gemini-research.html"],
-            ["Claude vs GitHub Copilot for coding", "claude-vs-github-copilot-coding.html"]
+            ["Perplexity vs Gemini for research", "perplexity-vs-gemini-research.html"]
           ]
         }
       ]
@@ -96,8 +94,6 @@
           title: "Best AI Tool Path",
           links: [
             ["About the site", "about.html"],
-            ["Editorial policy", "editorial-policy.html"],
-            ["Affiliate and advertising disclosure", "affiliate-disclosure.html"],
             ["Privacy", "privacy.html"]
           ]
         }

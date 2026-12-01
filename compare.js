@@ -47,20 +47,18 @@ function renderComparison(event) {
   const chosenTask = task.value;
   const rows = [
     ["Task fit", tool => tool.fit[chosenTask]],
-    ["Best suited workflow", tool => tool.fit[chosenTask]],
     ["Main trade-off", tool => tool.tradeoff],
     ["Check current plan/model", tool => `<a href="${tool.links.current}" target="_blank" rel="noopener noreferrer">Official plan and product page ↗</a> · <a href="${tool.links.models}" target="_blank" rel="noopener noreferrer">Models or documentation ↗</a>`]
   ];
-  const chooseFirst = chosenTask === "coding"
-    ? "Try GitHub Copilot or Cursor first if editor integration is your priority; try a general assistant when you need to reason through a wider problem."
-    : chosenTask === "research"
-      ? "Try Perplexity for a source-led web search or Gemini when its current web and Google integrations suit your workflow. Open primary sources either way."
-      : chosenTask === "education"
-        ? "Try the assistant that explains concepts clearly in your subject, then use your course materials to check its answer. Never submit generated work against your school's rules."
-        : chosenTask === "marketing"
-          ? "Try a general assistant for campaign thinking, then use a specialist design or marketing workflow if it saves real editing time."
-          : "Try the tool whose writing and analysis workflow fits your material, and compare its draft with your own brief and voice.";
-  result.innerHTML = `<h2>${first.name} vs ${second.name} for ${taskLabels[chosenTask]}</h2><table class="compare-table"><thead><tr><th scope="col">What to compare</th><th scope="col">${first.name}</th><th scope="col">${second.name}</th></tr></thead><tbody>${rows.map(([label, value]) => `<tr><th scope="row">${label}</th><td>${value(first)}</td><td>${value(second)}</td></tr>`).join("")}</tbody></table><div class="compare-verdict"><b>My practical starting point</b><p>${chooseFirst}</p><p>This is task-based guidance, not a claim that one provider always wins. Test both with the same non-sensitive task and verify current availability in your country.</p></div>`;
+  const taskChecks = {
+    coding: "Give both the same small code task, review their proposed changes, then run your tests.",
+    education: "Ask both to explain the same concept and check the answers against course material and your school's AI rules.",
+    research: "Ask the same question, open important citations, and confirm each source supports the claim.",
+    writing: "Give both the same brief, then compare accuracy, tone, and editing time.",
+    marketing: "Give both the same campaign brief, then check factual claims, audience fit, and brand voice."
+  };
+  const startingPoint = `Test ${first.name} and ${second.name} with the same ${taskLabels[chosenTask].toLowerCase()} sample: ${taskChecks[chosenTask]} Choose by accuracy, time saved, workflow fit, and current terms.`;
+  result.innerHTML = `<h2>${first.name} vs ${second.name} for ${taskLabels[chosenTask]}</h2><table class="compare-table"><thead><tr><th scope="col">What to compare</th><th scope="col">${first.name}</th><th scope="col">${second.name}</th></tr></thead><tbody>${rows.map(([label, value]) => `<tr><th scope="row">${label}</th><td data-label="${first.name}">${value(first)}</td><td data-label="${second.name}">${value(second)}</td></tr>`).join("")}</tbody></table><div class="compare-verdict"><b>How to choose</b><p>${startingPoint}</p><p>This is task-based guidance, not a claim that one provider always wins. Verify current availability in your country.</p></div>`;
 }
 
 fillOptions(toolA);
