@@ -1,0 +1,170 @@
+:root {
+  --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --display: var(--sans);
+}
+
+body {
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+p,
+li {
+  line-height: 1.7;
+}
+
+main p:not(.eyebrow):not(.breadcrumbs):not(.page-meta):not(.disclaimer),
+main li {
+  font-size: 17px;
+}
+
+.page-hero h1,
+.hero h1 {
+  font-family: var(--display);
+  font-size: clamp(38px, 5.5vw, 64px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+
+.article h2 {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.article h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.page-hero .lede {
+  font-size: 20px;
+}
+
+.nav-links,
+.nav-links a,
+.nav-dropdown > summary,
+.button,
+.control,
+.field input,
+.field select,
+.field textarea,
+.searchbox input {
+  font-size: 15px;
+}
+
+.mega-menu-heading {
+  font-size: 13px;
+}
+
+.nav-links .mega-menu-link {
+  font-size: 18px;
+}
+
+.breadcrumbs,
+.page-meta,
+.eyebrow,
+.disclaimer,
+.ad-slot,
+.ad-note,
+.search-hints,
+.directory-label,
+.tool-category,
+.compare-label,
+.prototype-note,
+.category-number,
+.tag,
+.coming-soon,
+.copyright,
+.drawer-section,
+.site-drawer-section {
+  font-size: 13px;
+}
+
+.article p,
+.article li,
+.tool-desc,
+.recommendation p,
+.profile p,
+.guide p,
+.trust-point,
+.hero-note,
+.results-line,
+.footer-about p,
+.detail-item span,
+.newsletter p,
+.dialog-content p,
+.pillar-compare p,
+.faq-grid details p,
+.standards p {
+  font-size: 17px;
+}
+
+.sidebar-card h2 {
+  font-size: 20px;
+}
+
+.sidebar-card a,
+.site-footer a,
+.footer-col a {
+  font-size: 15px;
+}
+
+.site-footer p,
+.footer-col b {
+  font-size: 14px;
+}
+
+.compare-field label {
+  font-size: 15px;
+}
+
+.compare-table {
+  font-size: 16px;
+}
+
+.compare-message {
+  font-size: 15px;
+}
+
+.site-drawer-link,
+.site-drawer-group summary,
+.drawer-link,
+.drawer-group summary,
+.site-drawer-about a {
+  font-size: 16px;
+}
+
+.site-drawer-links a,
+.drawer-group-links a {
+  font-size: 15px;
+}
+
+@media (max-width: 800px) {
+  .page-hero .lede {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 560px) {
+  .page-hero h1,
+  .hero h1 {
+    font-size: clamp(36px, 9vw, 46px);
+  }
+
+  .article h2 {
+    font-size: 28px;
+  }
+
+  .article h3 {
+    font-size: 20px;
+  }
+
+  .compare-table,
+  .compare-result .compare-table tbody td {
+    font-size: 15px;
+  }
+}
