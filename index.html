@@ -47,7 +47,8 @@
     .mega-menu{left:50%;transform:translateX(-50%);width:min(870px,calc(100vw - 32px))}.mega-menu>section{padding:0;margin:0}.mega-menu>section+section{padding-left:22px;border-left:1px solid #e6ece7}.mega-menu-1{width:min(540px,calc(100vw - 32px))}.mega-menu-heading{margin-bottom:14px;font-size:12px}.nav-links .mega-menu-link{padding:7px 0;font-size:16px;line-height:1.5}.nav-links .mega-menu-trending{position:relative;padding-left:18px}.nav-links .mega-menu-trending:before{position:absolute;left:1px;content:"\203A";font-size:19px;line-height:1.2}.mega-menu-footer{grid-column:1/-1;display:flex;align-items:center;gap:9px;margin:4px -28px -25px;padding:16px 28px;border-top:1px solid #e6ece7;border-radius:0 0 8px 8px;background:#fbfcfa;color:var(--ink);font-size:11px;font-weight:700;letter-spacing:1px;text-decoration:none;text-transform:uppercase}.mega-menu-footer:after{margin-left:2px;content:"\2192";color:var(--green-dark);font-size:17px}
     .article-page{max-width:920px}.article-page h1{max-width:820px}.article-page>p:not(.eyebrow){font-size:17px}.guide-jump{position:sticky;top:84px;z-index:4;margin:26px 0 36px}.guide-jump-links{gap:9px}.guide-jump-links a{border-radius:999px}.ai-tool-card{position:relative;margin:24px 0;padding:26px 28px;border:1px solid #dfe7df;border-radius:10px;background:linear-gradient(145deg,#fff 70%,#f4f8f1);box-shadow:0 12px 32px rgba(24,37,34,.055)}.ai-tool-card h3{margin-top:0;padding-bottom:12px;border-bottom:1px solid #edf1ec;font-size:26px}.ai-tool-card h4{margin:22px 0 7px;font-size:17px}.ai-tool-card ul{margin:10px 0 18px}.ai-tool-card .tool-verdict{padding:14px 16px;border-left:3px solid #86ad67;background:#edf4e9}.ai-tool-card .tool-verdict p{margin:0}.comparison-wrap{overflow:hidden;margin:20px 0 30px;border:1px solid #dce5dc;border-radius:10px}.comparison-wrap .comparison-table{margin:0}.comparison-wrap .comparison-table th{background:#edf4e9}.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq-item{padding:18px 20px;border:1px solid #dfe7df;border-radius:8px;background:#fbfcfa}.faq-item h3{margin:0 0 8px;font-size:17px}.faq-item p{margin:0;font-size:15px}.evaluation-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.evaluation-grid li{margin:0;padding:12px 14px;border:1px solid #e3e9e3;border-radius:7px;background:#fbfcfa}
     .review-button{display:inline-flex;min-height:46px;align-items:center;justify-content:center;gap:9px;margin-top:4px;padding:10px 16px;border:1px solid #182522;border-radius:6px;background:#182522;color:#fff!important;font-size:14px;font-weight:700;text-decoration:none!important;transition:transform .16s,background .16s}.review-button:hover{transform:translateY(-2px);background:#2d443b}.review-button:after{content:"\2192";font-size:18px}
-    @media(max-width:650px){.guide-jump{position:relative;top:auto}.guide-jump-links{display:grid;grid-template-columns:1fr}.guide-jump-links a{border-radius:6px}.ai-tool-card{padding:20px 18px}.comparison-wrap{overflow-x:auto}.faq-list,.evaluation-grid{grid-template-columns:1fr}}
+    .guide-jump{padding:18px 20px}.guide-jump-label{margin-bottom:10px;color:#172522}.guide-jump-links{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.guide-jump-links a{justify-content:flex-start;min-height:42px;border-radius:6px;padding:8px 12px;background:#edf4e9;border-color:#d4e2d0;color:#315128;font-size:13px}.guide-jump-links a:hover{border-color:#9db894;background:#dfecd8}.guide-jump-links a.jump-primary{background:#182522;border-color:#182522;color:#fff}.guide-jump-links a.jump-primary:hover{background:#2d443b}
+    @media(max-width:650px){.guide-jump{position:relative;top:auto}.guide-jump-links{display:grid;grid-template-columns:1fr 1fr}.guide-jump-links a{min-height:48px;border-radius:6px}.ai-tool-card{padding:20px 18px}.comparison-wrap{overflow-x:auto}.faq-list,.evaluation-grid{grid-template-columns:1fr}}
   </style>
 <link rel="stylesheet" href="typography.css?v=6"></head>
 <body>
@@ -127,7 +128,18 @@
       <p>Here, we examine their features, practical uses, strengths, and limitations, combining our research with relevant first-hand experience. If you want to explore any of these five platforms in greater depth, you can also find a separate, detailed review linked below each tool's section.</p>
       <nav id="find-tool" class="guide-jump" aria-label="Jump to sections in this guide">
         <span class="guide-jump-label">JUMP TO:</span><div class="guide-jump-links">
-          <a href="#top-recommendations">Top 5 AI Tools</a><a href="#tool-chatgpt">ChatGPT</a><a href="#tool-claude">Claude</a><a href="#tool-gemini">Gemini</a><a href="#tool-perplexity">Perplexity</a><a href="#tool-copilot">Copilot</a><a href="#quick-comparison">Comparison</a><a href="#choose-assistant">How to Choose</a><a href="#evaluation">How We Evaluate</a><a href="#faq">FAQ</a>
+          <a class="jump-primary" href="#top-recommendations">Top 5 AI Assistants</a>
+          <a href="top-ai-tools.html#canva">Best AI Image Tools</a>
+          <a href="top-ai-tools.html#runway">Best AI Video Tools</a>
+          <a href="top-ai-tools.html#elevenlabs">Best AI Voice Tools</a>
+          <a href="top-ai-tools.html#elevenlabs">Best AI Music Tools</a>
+          <a href="best-ai-coding-assistants.html">Best AI Coding Tools</a>
+          <a href="best-ai-for-research.html">Best AI Research Tools</a>
+          <a href="ai-marketing-tools.html">AI SEO &amp; Marketing Tools</a>
+          <a href="#quick-comparison">Quick Comparison</a>
+          <a href="#choose-assistant">How to Choose</a>
+          <a href="#evaluation">How We Evaluate</a>
+          <a href="#faq">FAQ</a>
         </div>
       </nav>
       <h2 id="top-recommendations">Our Top 5 AI Tools in 2026</h2>
