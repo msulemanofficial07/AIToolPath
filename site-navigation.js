@@ -126,6 +126,11 @@
   var nav = document.querySelector(".nav-links");
   if (nav) {
     nav.replaceChildren();
+    var homeLink = document.createElement("a");
+    homeLink.href = "index.html";
+    homeLink.textContent = "Home";
+    homeLink.className = "nav-home-link";
+    nav.appendChild(homeLink);
     groups.forEach(function (group) {
       var dropdown = document.createElement("details");
       dropdown.className = "nav-dropdown";
